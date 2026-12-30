@@ -1,6 +1,6 @@
 # 📊 Placement Portfolio — Business, Finance & Business Analysis
 
-A collection of 8 self-initiated projects demonstrating skills in **business management**, **accounting & finance**, and **business analysis**. Built to support applications for placement year roles in 2026.
+A collection of 11 self-initiated projects demonstrating skills in **business management**, **accounting & finance**, and **business analysis**. Built to support applications for placement year roles in 2026.
 
 ---
 
@@ -16,6 +16,9 @@ A collection of 8 self-initiated projects demonstrating skills in **business man
 | 6 | [Investment Portfolio Simulator](./6-investment-portfolio-simulator/) | Accounting & Finance | Python, yfinance, Pandas |
 | 7 | [Data Dashboard](./7-data-dashboard/) | Business Analysis | Python, Plotly, Dash |
 | 8 | [Process Improvement Proposal](./8-process-improvement-proposal/) | Business Analysis | Python, Flowcharts, BA Tools |
+| 9 | [Customer Churn Prediction](./9-customer-churn-prediction/) | Data & Business Analysis | Python, Pandas, scikit-learn |
+| 10 | [A/B Testing — Marketing Analysis](./10-ab-testing-marketing-analysis/) | Data & Business Analysis | Python, SciPy, Statistics |
+| 11 | [Credit Risk — Loan Analysis](./11-credit-risk-loan-analysis/) | Accounting & Finance | Python, Pandas, Risk Modelling |
 
 ---
 
@@ -28,6 +31,9 @@ A collection of 8 self-initiated projects demonstrating skills in **business man
 - Budget tracking and personal finance management
 - Investment analysis and portfolio management
 - Dashboard creation and data storytelling
+- Machine learning classification and model evaluation (scikit-learn)
+- A/B testing, hypothesis testing and statistical power analysis
+- Credit risk and expected-loss (PD × LGD × EAD) modelling
 - Report writing and professional documentation
 
 ---
